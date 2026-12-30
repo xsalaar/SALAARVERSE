@@ -22,6 +22,6 @@ data class GithubAssetDto(
 )
 
 interface GithubApi {
-    @GET("repos/asifbiswas96/NeuroVerse/releases/latest")
+    @GET("repos/xsalaar/SALAARVERSE/releases/latest")
     suspend fun getLatestRelease(): GithubReleaseDto
 }
