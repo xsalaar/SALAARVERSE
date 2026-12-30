@@ -100,7 +100,7 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.util.Locale
 
-private const val REPO_URL = "https://github.com/asifbiswas96/NeuroVerse"
+private const val REPO_URL = "https://github.com/xsalaar/SALAARVERSE"
 private val PAGE_MAX_WIDTH = 640.dp
 private val TWO_PANE_WIDTH = 840.dp
 
