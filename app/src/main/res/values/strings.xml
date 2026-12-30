@@ -430,7 +430,7 @@
     <string name="st_restored_settings">Your settings are back. Everything else was already here.</string>
     <string name="st_could_not_restore">That file didn\'t work</string>
     <string name="st_not_backup">That file isn\'t an XSalaar copy</string>
-    <string name="st_backup_newer">That copy comes from a newer version. Update NeuroVerse first.</string>
+    <string name="st_backup_newer">That copy comes from a newer version. Update XSalaar first.</string>
     <string name="st_merge_note">Adds to what you have. Nothing here is deleted.</string>
     <string name="st_export_diag">Save a problem report</string>
     <string name="st_diag_hint">Details about this device, to help us fix a problem</string>
@@ -458,7 +458,7 @@
     <string name="st_repo_data_body">A source only tells XSalaar where to look. It can\'t run anything on your device.</string>
     <string name="st_source_install_note">Add at least one source so there\'s somewhere to play from.</string>
     <string name="st_extensions_data_only">Sources only tell XSalaar where to look. They can\'t run anything on your device.</string>
-    <string name="st_race_note">When you press Play, NeuroVerse asks every source and uses the fastest.</string>
+    <string name="st_race_note">When you press Play, XSalaar asks every source and uses the fastest.</string>
     <string name="st_add_repo_hint">Add a repository or Stremio add-on</string>
     <string name="st_add_repository">Add repository</string>
     <string name="st_repo_placeholder">Paste a link to an index.json, or a Stremio add-on\'s manifest.json (stremio:// links work too)</string>
@@ -527,7 +527,7 @@
     <string name="pf_keep_one">You need at least one profile</string>
     <string name="pf_this_history">What this profile watched, and its place in every video</string>
     <string name="pf_clear_profile_history">You\'ll lose your place in it, and it leaves Home.</string>
-    <string name="pf_welcome">Welcome to NeuroVerse</string>
+    <string name="pf_welcome">Welcome to XSalaar</string>
     <string name="pf_thanks">Glad you\'re here.</string>
     <string name="pf_needs_playback">Not everything plays yet</string>
 
@@ -609,7 +609,7 @@
     <string name="er_vidking_integrity">Vidking payload failed integrity validation</string>
     <string name="er_vidking_empty">Vidking returned an empty payload</string>
     <string name="er_subsource_no_token">SubSource didn\'t send the subtitles. Try another one.</string>
-    <string name="er_tmdb_links">NeuroVerse opens movie and series links from TMDB</string>
+    <string name="er_tmdb_links">XSalaar opens movie and series links from TMDB</string>
     <string name="er_offline_short">You\'re offline</string>
     <string name="er_download_started">Downloading. You\'ll find it in Downloads.</string>
     <string name="er_downloading_update">Downloading update</string>
@@ -1059,7 +1059,7 @@
         <item quantity="other">%1$d videos imported</item>
     </plurals>
     <string name="local_no_files_title">No local videos</string>
-    <string name="local_no_files_body">Import video files from your device to watch them in NeuroVerse</string>
+    <string name="local_no_files_body">Import video files from your device to watch them in XSalaar</string>
     <string name="local_file">My video</string>
     <string name="local_delete_confirm_title">Take this off the list?</string>
     <string name="local_delete_confirm_body">The video itself stays on your device.</string>
@@ -1074,8 +1074,8 @@
     <string name="sort_duration_asc">Shortest duration</string>
     <string name="dl_save_in_progress">Already saving this one to Downloads</string>
     <string name="dl_storage_permission_needed">Allow access to your files to keep videos in your Downloads folder</string>
-    <string name="dl_save_unsupported">This one can only be watched inside NeuroVerse</string>
-    <string name="dl_save_protected">This one can only be watched inside NeuroVerse</string>
+    <string name="dl_save_unsupported">This one can only be watched inside XSalaar</string>
+    <string name="dl_save_protected">This one can only be watched inside XSalaar</string>
 
     <!-- Issue 19: delete confirmation + download source picker -->
     <string name="dl_delete_confirm">Delete download?</string>
@@ -1291,7 +1291,7 @@
     <string name="st_storage_move_body">%1$s of downloads will move there. XSalaar restarts when it is done.</string>
     <string name="st_storage_move">Move</string>
     <string name="st_storage_moving">Moving downloads</string>
-    <string name="st_storage_moving_body">%1$d%% done. Keep NeuroVerse open.</string>
+    <string name="st_storage_moving_body">%1$d%% done. Keep XSalaar open.</string>
     <string name="st_storage_move_failed">Could not move downloads. They are still where they were.</string>
     <string name="st_storage_missing">The SD card with your downloads is not inserted</string>
     <string name="st_charging_only">Only while charging</string>
@@ -1658,7 +1658,7 @@
     <string name="cd_expanded">Open</string>
     <string name="cd_collapsed">Folded</string>
     <string name="store_your_sources">Your sources</string>
-    <string name="store_subtitle">Where NeuroVerse looks for things to play</string>
+    <string name="store_subtitle">Where XSalaar looks for things to play</string>
     <string name="store_page_mine">Yours</string>
     <string name="store_page_find">Find more</string>
     <string name="store_kind_movies">Movies</string>
@@ -1686,7 +1686,7 @@
     <string name="store_fine_body">Working well.</string>
     <string name="store_none_on">Nothing to play from</string>
     <string name="store_none_on_body">Turn on a source below, or find a new one.</string>
-    <string name="store_ready_one_body">When you press Play, this is where NeuroVerse looks.</string>
+    <string name="store_ready_one_body">When you press Play, this is where XSalaar looks.</string>
     <string name="store_all_body">When you press Play, they are all asked at the same time.</string>
     <string name="store_order_body">When you press Play, they are asked one by one from the top, until one has it.</string>
     <string name="store_more_count">+%1$d</string>
