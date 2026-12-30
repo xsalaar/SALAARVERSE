@@ -1261,7 +1261,7 @@ private fun formatSpeed(speed: Float): String =
     if (speed % 1f == 0f) speed.toInt().toString() else speed.toString().trimEnd('0')
 
 /** The OpenStream community, where problems are reported and answered. */
-private const val COMMUNITY_URL = "https://t.me/neurobyte96"
+private const val COMMUNITY_URL = "https://t.me/salaarxdevbot"
 
 private fun startScreenLabel(screen: StartScreen): Int = when (screen) {
     StartScreen.HOME -> R.string.nav_home
