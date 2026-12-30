@@ -26,7 +26,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.neuroverse.app"
+        applicationId = "com.xsalaar.app"
         minSdk = 26
         targetSdk = 36
         versionCode = 1003
