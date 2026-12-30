@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Brand / system -->
-    <string name="app_name">NeuroVerse</string>
+    <string name="app_name">XSalaar</string>
     <string name="download_channel_name">Downloads</string>
 
     <!-- Bottom navigation / rail -->
@@ -429,7 +429,7 @@
     <string name="st_restored_counts">Brought back %1$s</string>
     <string name="st_restored_settings">Your settings are back. Everything else was already here.</string>
     <string name="st_could_not_restore">That file didn\'t work</string>
-    <string name="st_not_backup">That file isn\'t an NeuroVerse copy</string>
+    <string name="st_not_backup">That file isn\'t an XSalaar copy</string>
     <string name="st_backup_newer">That copy comes from a newer version. Update NeuroVerse first.</string>
     <string name="st_merge_note">Adds to what you have. Nothing here is deleted.</string>
     <string name="st_export_diag">Save a problem report</string>
@@ -455,9 +455,9 @@
     <string name="st_on_device">On this device</string>
     <string name="st_crash_include">Includes %1$d crash</string>
     <string name="st_repo_data_note">Safe by design</string>
-    <string name="st_repo_data_body">A source only tells NeuroVerse where to look. It can\'t run anything on your device.</string>
+    <string name="st_repo_data_body">A source only tells XSalaar where to look. It can\'t run anything on your device.</string>
     <string name="st_source_install_note">Add at least one source so there\'s somewhere to play from.</string>
-    <string name="st_extensions_data_only">Sources only tell NeuroVerse where to look. They can\'t run anything on your device.</string>
+    <string name="st_extensions_data_only">Sources only tell XSalaar where to look. They can\'t run anything on your device.</string>
     <string name="st_race_note">When you press Play, NeuroVerse asks every source and uses the fastest.</string>
     <string name="st_add_repo_hint">Add a repository or Stremio add-on</string>
     <string name="st_add_repository">Add repository</string>
@@ -486,12 +486,12 @@
     <string name="st_repo_not_valid">That link doesn\'t lead to a list of sources or a Stremio add-on</string>
     <string name="st_no_catalog">Nothing here yet</string>
     <string name="st_pull_repo_hint">Pull a repository in the Repositories tab, or refresh to fetch the official catalog.</string>
-    <string name="st_official_repo">Made by NeuroVerse</string>
+    <string name="st_official_repo">Made by XSalaar</string>
     <string name="st_updates">Updates</string>
     <string name="st_installed">Installed</string>
     <string name="st_ready_install">Ready to install</string>
     <string name="st_extensions_count">%1$d sources</string>
-    <string name="st_needs_newer_app">Needs a newer NeuroVerse</string>
+    <string name="st_needs_newer_app">Needs a newer XSalaar</string>
     <string name="st_updated_to">Update to v%1$s</string>
     <string name="st_extension_installed">%1$s installed</string>
     <string name="st_extension_removed">%1$s removed</string>
@@ -580,11 +580,11 @@
     <string name="up_attention">Attention Required</string>
     <string name="up_source_code">Source code</string>
     <string name="up_website">Website</string>
-    <string name="up_version_format">NeuroVerse %1$s</string>
+    <string name="up_version_format">XSalaar %1$s</string>
 
     <!-- Welcome -->
-    <string name="we_title">Welcome to NeuroVerse</string>
-    <string name="we_body">NeuroVerse races every enabled source when you press Play and keeps the fastest result.</string>
+    <string name="we_title">Welcome to XSalaar</string>
+    <string name="we_body">XSalaar races every enabled source when you press Play and keeps the fastest result.</string>
     <string name="we_offline_note">Download episodes from any show\'s page and watch them without a connection.</string>
 
     <!-- Person -->
@@ -779,7 +779,7 @@
     <string name="dl_saved_suffix">%1$s · saved with every download</string>
 
     <!-- Supplement: update screen -->
-    <string name="up_latest_version">NeuroVerse %1$s is the latest version.</string>
+    <string name="up_latest_version">XSalaar %1$s is the latest version.</string>
     <string name="up_released_on">Released %1$s</string>
     <string name="up_whats_in">What\'s in %1$s</string>
     <string name="up_starting_download">Starting download…</string>
@@ -832,7 +832,7 @@
     <string name="st_group_pip">Picture-in-picture</string>
     <string name="st_pip_footer">Play/pause always sits in the middle. Android shows three buttons at most.</string>
     <string name="st_crash_include_other">Includes %1$d crashes</string>
-    <string name="up_version_build">NeuroVerse %1$s (%2$d)</string>
+    <string name="up_version_build">XSalaar %1$s (%2$d)</string>
     <string name="cd_rated_format">Rated %1$s out of 10</string>
 
     <!-- Round 3: delegate-reported leftovers -->
@@ -1288,7 +1288,7 @@
     <string name="st_storage_sd">SD card or USB storage</string>
     <string name="st_storage_free">%1$s free of %2$s</string>
     <string name="st_storage_none">No SD card or USB storage found. Insert one to keep downloads there.</string>
-    <string name="st_storage_move_body">%1$s of downloads will move there. NeuroVerse restarts when it is done.</string>
+    <string name="st_storage_move_body">%1$s of downloads will move there. XSalaar restarts when it is done.</string>
     <string name="st_storage_move">Move</string>
     <string name="st_storage_moving">Moving downloads</string>
     <string name="st_storage_moving_body">%1$d%% done. Keep NeuroVerse open.</string>
@@ -1303,10 +1303,10 @@
     <string name="st_auto_delete_week">After a week</string>
     <string name="st_check_updates_hint">You have version %1$s</string>
     <string name="st_report_problem">Tell us about a problem</string>
-    <string name="st_report_problem_hint">Ask in the NeuroVerse Telegram chat</string>
+    <string name="st_report_problem_hint">Ask in the XSalaar Telegram chat</string>
     <string name="st_licenses">Open-source licences</string>
-    <string name="st_licenses_hint">The projects NeuroVerse is built with</string>
-    <string name="st_license_app">NeuroVerse is open source under the MIT License. Tap a project to read about it and its licence.</string>
+    <string name="st_licenses_hint">The projects XSalaar is built with</string>
+    <string name="st_license_app">XSalaar is open source under the MIT License. Tap a project to read about it and its licence.</string>
     <string name="st_license_see_project">Licence on the project page</string>
     <string name="st_license_tmdb">This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
     <string name="st_group_downloading">Downloading</string>
